@@ -25,7 +25,7 @@ Changelog = "https://github.com/vlaci/lzallright/blob/main/CHANGELOG.md"
 [dependency-groups]
 dev = [
     "ruff>=0.17,<0.18",
-    "ty>=0.0.84,<0.1"
+    "ty>=1.5,<1.6"
 ]
 test = [
     "pytest>=9.1,<10.0"
